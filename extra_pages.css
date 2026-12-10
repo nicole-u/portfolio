@@ -1,0 +1,181 @@
+header {
+    padding:  12.5% 5% 5% 7.5%;
+    font-family:"Hachi Maru Pop", "Sour Gummy", "Marhey", sans-serif;
+    font-weight:bolder;
+    color:white;
+    text-shadow: 0 0 15px #000000, 0 0 5px darkblue;
+    background-image: url("images/header bg.png");
+    max-width:100%;
+    height:50%;
+    background-position:center;
+    background-size: cover;
+}
+
+body {
+    background: linear-gradient(to bottom, #fafdff, #e2f1ff);
+}
+
+a#backLink {
+    justify-content:center;
+    margin:auto;
+    font-family:Raleway, sans-serif;
+    font-size: 1.5em;
+    padding:2.5%;
+}
+
+h1 {
+    font-size:2.75em;
+}
+
+h2 {
+    padding: 5% 5% 5% 5%;
+    font-family:Cause, sans-serif;
+    font-weight:700;
+    font-size:1.7em;
+    text-align:center;
+}
+
+p {
+    padding: 5% 3% 3% 3%;
+    font-family:Raleway, sans-serif;
+    font-size: 1.1em;
+}
+
+p.description {
+    font-family:Raleway, sans-serif;
+    text-align:center;
+    padding-top:5%;
+    font-size:1.35em;
+}
+
+a {
+    padding: 5% 3% 3% 3%;
+    font-family:Raleway, sans-serif;
+    font-size: 1.1em;
+}
+
+a#steam {
+    font-family:Raleway, sans-serif;
+    font-size:1.1em;
+    font-weight:700;
+    justify-content:center;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.container  {
+    display:flex;
+    flex-wrap:wrap;
+    padding:0.5%;
+}
+
+.column img {
+    padding: 2.5%;
+    vertical-align:middle;
+}
+
+.column video {
+    padding: 2.5%;
+    vertical-align:middle;
+}
+
+img.gameLogos:hover {
+    outline: 7px outset rgb(28, 99, 205);
+}
+
+/*two columns under 800px*/
+@media screen and (min-width:601px) and (max-width:800px) {
+    .column {
+        flex: 50%;
+        max-width: 50%;
+    }
+
+    img {
+        width:100%;
+        height:auto;
+        transition:scale .5s;
+    }
+    img:hover {
+        scale:110%;
+    }
+    img#banner:hover {
+        scale:125%;
+    }
+    img.stamp:hover {
+        scale:120%;
+    }
+
+    video {
+        width:100%;
+        height: auto;
+        vertical-align:middle;
+    }
+}
+
+/*one column under 600px*/
+@media screen and (max-width:600px) {
+    .column {
+        flex: 100%;
+        max-width: 100%;
+        scale:95%;
+    }
+    img {
+        width:100%;
+        height:auto;
+        transition:scale .5s;
+    }
+    img:hover {
+        scale:105%;
+    }
+    img#banner:hover {
+        scale:115%;
+    }
+    img.stamp:hover {
+        scale:110%;
+    }
+    video {
+        width:100%;
+        height: auto;
+        vertical-align:middle;
+    }
+}
+@media screen and (min-width:801px) {
+    .column {
+        flex: 33%;
+        max-width: 33%;
+        padding:2%;
+    }
+
+    img {
+        width:100%;
+        height:auto;
+        transition: scale 0.5s;
+        padding:2%;
+    }
+
+    img:hover {
+        scale:110%;
+    }
+
+    img#banner:hover {
+        scale:150%;
+    }
+
+    img.stamp:hover {
+        scale:125%;
+    }
+    video {
+        width:100%;
+        height: auto;
+        vertical-align:middle;
+    }
+
+    .column a {
+        font-family:Raleway, sans-serif;
+        font-size:1.25em;
+        font-weight:700;
+        justify-content:center;
+    }
+}
